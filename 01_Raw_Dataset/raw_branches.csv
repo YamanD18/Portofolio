@@ -1,0 +1,10 @@
+branch_id,nama_cabang,kota,provinsi,wilayah
+B01,Cabang Jakarta,Jakarta,DKI Jakarta,Jabodetabek
+B02,Cabang Tangerang,Tangerang,Banten,Jabodetabek
+B03,Cabang Bandung,Bandung,Jawa Barat,Jawa
+B04,Cabang Surabaya,Surabaya,Jawa Timur,Jawa
+B05,Cabang Medan,Medan,Sumatera Utara,Sumatera
+B06,Cabang Palembang,Palembang,Sumatera Selatan,Sumatera
+B07,Cabang Makassar,Makassar,Sulawesi Selatan,Sulawesi
+B08,Cabang Balikpapan,Balikpapan,Kalimantan Timur,Kalimantan
+B09,Cabang Denpasar,Denpasar,Bali,Bali & Nusa Tenggara

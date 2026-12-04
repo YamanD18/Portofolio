@@ -1,0 +1,37 @@
+product_id,nama_produk,kategori,harga_jual,harga_pokok
+P001,Smartphone Android 6/128GB,Elektronik,3200000,2784000
+P002,Earbuds Bluetooth TWS,Elektronik,350000,245000
+P003,Power Bank 10000mAh,Elektronik,220000,158400
+P004,Smart TV LED 43 Inch,Elektronik,3900000,3432000
+P005,Speaker Bluetooth Portable,Elektronik,480000,350400
+P006,Smartwatch Fitness Band,Elektronik,750000,562500
+P007,Kemeja Batik Pria,Fashion,185000,107300
+P008,Hijab Voal Premium,Fashion,95000,52300
+P009,Kaos Polos Cotton Combed,Fashion,75000,45000
+P010,Celana Chino Slim Fit,Fashion,235000,145700
+P011,Sepatu Sneakers Casual,Fashion,395000,256800
+P012,Tas Ransel Urban,Fashion,210000,126000
+P013,Rice Cooker 1.8 Liter,Rumah Tangga,420000,302400
+P014,Blender Multifungsi,Rumah Tangga,310000,217000
+P015,Set Panci Anti Lengket,Rumah Tangga,385000,257900
+P016,Dispenser Air Galon Bawah,Rumah Tangga,950000,760000
+P017,Setrika Uap,Rumah Tangga,275000,192500
+P018,Kipas Angin Berdiri,Rumah Tangga,340000,248200
+P019,Kopi Arabika Gayo 250gr,Makanan & Minuman,85000,63800
+P020,Teh Celup Premium isi 50,Makanan & Minuman,32000,25000
+P021,Minyak Goreng 2 Liter,Makanan & Minuman,38000,34200
+P022,Beras Premium 5 Kg,Makanan & Minuman,78000,69400
+P023,Mi Instan Box isi 40,Makanan & Minuman,118000,101500
+P024,Madu Murni 500ml,Makanan & Minuman,95000,66500
+P025,Serum Wajah Niacinamide,Kecantikan & Perawatan,89000,40000
+P026,Sunscreen SPF 50,Kecantikan & Perawatan,75000,36000
+P027,Sabun Cuci Muka Gentle,Kecantikan & Perawatan,45000,23400
+P028,Shampoo Anti Ketombe,Kecantikan & Perawatan,38000,22800
+P029,Lipstik Matte,Kecantikan & Perawatan,69000,31000
+P030,Parfum Eau de Toilette,Kecantikan & Perawatan,165000,82500
+P031,Matras Yoga Premium,Olahraga,145000,89900
+P032,Dumbbell Set 10 Kg,Olahraga,260000,182000
+P033,Raket Badminton Carbon,Olahraga,320000,208000
+P034,Bola Futsal Official,Olahraga,175000,119000
+P035,Botol Minum Sport 1L,Olahraga,55000,30300
+P036,Sepatu Lari Ringan,Olahraga,450000,301500

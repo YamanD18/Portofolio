@@ -1,0 +1,11 @@
+customer_id,nama_pelanggan,tipe_pelanggan,kota,jumlah_transaksi,total_belanja
+C0249,Eko Purnama,Reguler,Denpasar,120,68822200
+C0128,Maya Susanto,Reseller,Denpasar,41,59472250
+C0188,Rizky Hidayat,Reseller,Bandung,46,59104300
+C0131,Maya Rahmawati,Reseller,Jakarta,45,52588050
+C0652,Fajar Lubis,Reseller,Jakarta,29,51682350
+C0682,Lestari Utami,Reseller,Medan,29,50570650
+C0376,Eko Rahmawati,Reseller,Medan,40,48755950
+C0656,Siti Firmansyah,Member,Jakarta,62,34844100
+C0126,Arif Wijaya,Reseller,Bandung,29,32484000
+C0693,Joko Firmansyah,Reseller,Surabaya,26,30962950

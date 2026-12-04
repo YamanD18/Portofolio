@@ -1,0 +1,19 @@
+langkah,masalah,jumlah_ditemukan,penanganan
+0,Jumlah baris data mentah,3929,Titik awal
+1a,Kategori produk tidak konsisten (huruf/spasi/&),12,TRIM+LOWER lalu mapping ke 6 kategori baku
+1b,Penulisan kota pelanggan tidak konsisten,60,TRIM + PROPER
+1c,Jenis kelamin pelanggan kosong,22,Diisi 'Tidak Diketahui'
+2,product_id huruf kecil / ada spasi,15,TRIM + UPPER
+3,Baris duplikat persis (semua kolom sama),40,"Dihapus, simpan kemunculan pertama"
+4,"Format tanggal tidak seragam (dd/mm/yyyy, '12 Mar 2025')",1151,Diparsing ke satu format yyyy-mm-dd
+5,unit_price tersimpan sebagai teks 'Rp 1.250.000',231,"Hapus 'Rp', titik, spasi lalu ubah ke angka"
+6a,Quantity <=0 (negatif/nol),12,Baris dihapus dari analisis (bukan penjualan valid)
+6b,Quantity outlier (>5 unit) pada barang harga >= Rp1 juta,4,Baris dihapus (dugaan salah input). Qty besar untuk barang murah/reseller TIDAK dianggap error
+7,unit_price = 0 atau berbeda jauh dari harga master (salah ketik x10),10,Diganti dengan harga_jual dari master produk (INDEX/MATCH)
+8a,customer_id kosong,58,Diisi 'UNKNOWN' (transaksi tetap valid)
+8b,payment_method kosong,77,Diisi 'Tidak Diketahui'
+8c,discount_pct kosong,115,Diisi 0 (asumsi: tidak ada diskon)
+8d,sales_channel kosong,38,Diisi 'Tidak Diketahui'
+9a,Penulisan sales_channel tidak konsisten,459,TRIM+LOWER lalu mapping nilai baku
+9b,Penulisan payment_method tidak konsisten,455,TRIM+LOWER lalu mapping nilai baku
+10,Jumlah baris data bersih,3873,3929 - 40 duplikat - 16 qty tidak valid = 3873

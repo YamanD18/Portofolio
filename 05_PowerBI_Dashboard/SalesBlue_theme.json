@@ -1,0 +1,36 @@
+{
+ "name": "Sales Blue",
+ "dataColors": [
+  "#1F6FEB",
+  "#0B1F3A",
+  "#6FA8FF",
+  "#B9D3FA",
+  "#F59E0B",
+  "#6B7280",
+  "#3B82F6",
+  "#93C5FD"
+ ],
+ "background": "#FFFFFF",
+ "foreground": "#0B1F3A",
+ "tableAccent": "#1F6FEB",
+ "good": "#16A34A",
+ "bad": "#DC2626",
+ "neutral": "#F59E0B",
+ "textClasses": {
+  "title": {
+   "fontFace": "Segoe UI Semibold",
+   "color": "#0B1F3A",
+   "fontSize": 14
+  },
+  "label": {
+   "fontFace": "Segoe UI",
+   "color": "#374151",
+   "fontSize": 10
+  },
+  "callout": {
+   "fontFace": "Segoe UI Semibold",
+   "color": "#0B1F3A",
+   "fontSize": 28
+  }
+ }
+}

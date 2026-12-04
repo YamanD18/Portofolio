@@ -1,0 +1,11 @@
+pemeriksaan,lulus
+Tidak ada nilai kosong,True
+Tidak ada duplikat (order_id+product_id),True
+Quantity > 0 dan harga > 0,True
+Tanggal dalam 2025,True
+6 kategori baku,True
+net_sales = qty x harga x (1-diskon),True
+Semua product_id ada di master,True
+Semua branch_id ada di master,True
+Customer_id valid atau UNKNOWN,True
+Rekonsiliasi baris: raw - dup - invalid = clean,True
