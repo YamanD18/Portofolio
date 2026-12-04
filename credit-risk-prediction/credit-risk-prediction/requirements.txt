@@ -1,0 +1,12 @@
+# Python 3.11+ (dibutuhkan scikit-learn 1.8)
+pandas>=2.0
+numpy>=1.26
+# Versi dikunci karena model disimpan dengan joblib/pickle. Jika versi berbeda,
+# jalankan ulang notebook untuk melatih ulang model.
+scikit-learn==1.8.0
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+streamlit>=1.35
+
+# Opsional (pengembangan): pip install jupyter pytest

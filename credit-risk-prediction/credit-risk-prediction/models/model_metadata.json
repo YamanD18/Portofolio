@@ -1,0 +1,21 @@
+{
+  "model": "HistGradientBoostingClassifier (pipeline dengan pra-pemrosesan)",
+  "scikit_learn_version": "1.8.0",
+  "dilatih_pada": "2026-10-11",
+  "jumlah_data_latih": 25927,
+  "jumlah_data_uji": 6482,
+  "threshold": 0.14,
+  "asumsi_biaya": {
+    "false_negative": 5,
+    "false_positive": 1
+  },
+  "metrik_data_uji": {
+    "roc_auc": 0.9489,
+    "pr_auc": 0.9077,
+    "brier_score": 0.0503,
+    "recall": 0.8724,
+    "precision": 0.6524,
+    "f1": 0.7465,
+    "akurasi": 0.8704
+  }
+}
